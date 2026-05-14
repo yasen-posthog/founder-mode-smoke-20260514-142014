@@ -1,0 +1,10 @@
+:root {
+    --brand-primary: #2563EB;
+    --brand-accent: #2563EB;
+    --brand-neutral: #F8FAFC;
+}
+
+/* Brand color flows through links + bullet markers on Tailwind's `prose` content. */
+.prose a { color: var(--brand-primary); }
+.prose strong { color: var(--brand-primary); }
+.prose ul > li::marker { color: var(--brand-accent); }

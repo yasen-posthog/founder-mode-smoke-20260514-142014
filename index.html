@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HedgehogMatch</title>
+    <meta name="description" content="Find compatible hedgehog matches with verified vet records.">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Expose brand vars as Tailwind classes (`bg-brand-primary`, `text-brand-accent`, …).
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: 'var(--brand-primary)',
+                            accent: 'var(--brand-accent)',
+                            neutral: 'var(--brand-neutral)',
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+<main>
+<section id="hero" class="py-12 px-6 md:py-16" data-section-name="Hero" data-classification="core">
+    <div class="max-w-3xl mx-auto prose prose-lg">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight mt-4 mb-4">Find compatible hedgehog matches in days, not months</h1>
+<p class="my-3 leading-relaxed">Verified vet records and genetic compatibility, built in.</p>
+<p class="my-3 leading-relaxed"><a href="#" class="text-brand-primary underline">Start matching →</a></p>
+    </div>
+</section>
+<section id="features" class="py-12 px-6 md:py-16" data-section-name="Features" data-classification="core">
+    <div class="max-w-3xl mx-auto prose prose-lg">
+        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight mt-6 mb-3">What makes us different</h2>
+<ul class="list-disc pl-6 space-y-1 my-3"><li><strong>Vet record verification</strong> — every hedgehog has a vetted health summary</li><li><strong>Genetic compatibility</strong> — score every match before you commit</li><li><strong>Local meetups</strong> — book intro sessions at partner vet clinics</li></ul>
+    </div>
+</section>
+<section id="faq" class="py-12 px-6 md:py-16" data-section-name="FAQ" data-classification="core">
+    <div class="max-w-3xl mx-auto prose prose-lg">
+        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight mt-6 mb-3">Frequently asked questions</h2>
+<p class="my-3 leading-relaxed"><strong>How do you verify vet records?</strong> We partner with vet clinics who upload directly.</p>
+<p class="my-3 leading-relaxed"><strong>Is matching guaranteed to be compatible?</strong> No guarantee — we score compatibility, owners still meet first.</p>
+    </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
